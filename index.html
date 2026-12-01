@@ -48,8 +48,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .wrap{max-width:68rem;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
 .band{padding-block:clamp(3rem,8vw,6rem)}
 .band--tint{background:transparent}
-/* Cómo trabajamos: espacio entre el botón de agenda y «El marco del proceso» a la mitad, con un sendero conector en medio */
-#como-trabajamos{padding-bottom:clamp(1.15rem,3vw,2.15rem)}
+/* La consultoría (antes «Cómo trabajamos»): espacio entre el botón de agenda y «El marco del proceso» a la mitad, con un sendero conector en medio */
+#la-consultoria{padding-bottom:clamp(1.15rem,3vw,2.15rem)}
 #marco{padding-top:clamp(1.15rem,3vw,2.15rem)}
 .divider{height:clamp(2.5rem,6vw,3.5rem);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 56' fill='none' stroke-linecap='round'%3E%3Cg opacity='.7'%3E%3Cpath d='M20 34 C110 34 130 14 220 14 S340 42 430 36 S510 18 540 18' stroke='%232F4A6B' stroke-opacity='.7' stroke-width='2' stroke-dasharray='2 9'/%3E%3Ccircle cx='20' cy='34' r='4' fill='%23F6F1E7' stroke='%232F4A6B' stroke-opacity='.8' stroke-width='2'/%3E%3Ccircle cx='220' cy='14' r='4' fill='%23F6F1E7' stroke='%232F4A6B' stroke-opacity='.8' stroke-width='2'/%3E%3Ccircle cx='430' cy='36' r='4' fill='%23F6F1E7' stroke='%232F4A6B' stroke-opacity='.8' stroke-width='2'/%3E%3Ccircle cx='540' cy='18' r='4.8' fill='%23E8BC62' stroke='none'/%3E%3C/g%3E%3C/svg%3E") no-repeat center/contain}
 .divider--2{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 56' fill='none' stroke='%236F8A62' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='22' cy='28' r='4.5' fill='%23F6F1E7'/%3E%3Cpath d='M34 28 C90 28 150 22 232 28'/%3E%3Ccircle cx='266' cy='28' r='19'/%3E%3Ccircle cx='294' cy='28' r='19'/%3E%3Ccircle cx='280' cy='28' r='4.6' fill='%23E8BC62' stroke='none'/%3E%3Cpath d='M328 28 C410 34 470 28 512 28'/%3E%3Cpath d='M538 15 C539 25 543 27 550 28 C543 29 539 31 538 41 C537 31 533 29 526 28 C533 27 537 25 538 15 Z'/%3E%3C/svg%3E")}
@@ -330,13 +330,13 @@ footer .notice{flex-basis:100%}
 
 /* Elementos gráficos de fondo: pocos, muy tenues, en una esquina; transmiten calma y claridad, no enredo. */
 :root{--d-sendero:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 150' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 120 C150 120 190 40 330 40 S470 120 610 100 S760 30 790 28' stroke='%232F4A6B' stroke-opacity='.4' stroke-width='3' stroke-dasharray='0.5 11'/%3E%3Ccircle cx='790' cy='28' r='5' fill='%23E8BC62' stroke='none'/%3E%3C/svg%3E");--d-conc:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 500' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='250' cy='250' r='30' stroke='%23A3B994' stroke-opacity='0.90' stroke-width='1.4'/%3E%3Ccircle cx='250' cy='250' r='62' stroke='%23A3B994' stroke-opacity='0.83' stroke-width='1.4'/%3E%3Ccircle cx='250' cy='250' r='94' stroke='%23A3B994' stroke-opacity='0.76' stroke-width='1.4'/%3E%3Ccircle cx='250' cy='250' r='126' stroke='%23A3B994' stroke-opacity='0.69' stroke-width='1.4'/%3E%3Ccircle cx='250' cy='250' r='158' stroke='%23A3B994' stroke-opacity='0.62' stroke-width='1.4'/%3E%3Ccircle cx='250' cy='250' r='190' stroke='%23A3B994' stroke-opacity='0.55' stroke-width='1.4'/%3E%3Ccircle cx='250' cy='250' r='222' stroke='%23A3B994' stroke-opacity='0.48' stroke-width='1.4'/%3E%3Ccircle cx='250' cy='250' r='4' fill='%23E8BC62' stroke='none'/%3E%3C/svg%3E");--d-arco:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 200' fill='none' stroke-linecap='round'%3E%3Cpath d='M0 170 C190 70 400 40 690 92' stroke='%232F4A6B' stroke-opacity='.45' stroke-width='2' stroke-dasharray='2 9'/%3E%3Ccircle cx='740' cy='92' r='44' stroke='%232F4A6B' stroke-opacity='.3' stroke-width='1.6' stroke-dasharray='2 9'/%3E%3Ccircle cx='740' cy='92' r='26' stroke='%23A3B994' stroke-opacity='.9' stroke-width='1.8'/%3E%3Ccircle cx='740' cy='92' r='5.5' fill='%23E8BC62' stroke='none'/%3E%3C/svg%3E");--d-anillo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M193.7 68.4 A90 90 0 1 1 165.0 42.1' stroke='%232F4A6B' stroke-opacity='.28' stroke-width='1.5'/%3E%3Ccircle cx='193.4' cy='41.2' r='4' fill='%23E8BC62' stroke='none' fill-opacity='.85'/%3E%3C/svg%3E");--d-puntos:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 60' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 30 L390 30' stroke='%23A3B994' stroke-opacity='.6' stroke-width='1.4'/%3E%3Ccircle cx='60' cy='30' r='6' fill='%23F6F1E7' stroke='%232F4A6B' stroke-opacity='.35' stroke-width='1.4'/%3E%3Ccircle cx='200' cy='30' r='6' fill='%23F6F1E7' stroke='%232F4A6B' stroke-opacity='.35' stroke-width='1.4'/%3E%3Ccircle cx='340' cy='30' r='6' fill='%23F6F1E7' stroke='%232F4A6B' stroke-opacity='.35' stroke-width='1.4'/%3E%3Ccircle cx='340' cy='30' r='3' fill='%23E8BC62' stroke='none'/%3E%3C/svg%3E");--d-circ:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='120' cy='120' r='80' stroke='%23A3B994' stroke-opacity='.7' stroke-width='1.4'/%3E%3Ccircle cx='120' cy='120' r='4' fill='%23E8BC62' stroke='none' fill-opacity='.85'/%3E%3C/svg%3E");--d-horiz:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 80' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M0 50 L600 50' stroke='%23A3B994' stroke-opacity='.6' stroke-width='1.4'/%3E%3Ccircle cx='470' cy='50' r='5' fill='%23E8BC62' stroke='none' fill-opacity='.85'/%3E%3C/svg%3E")}
-.hero,section[aria-labelledby="para-quien"],#como-empezar,#preguntas,#como-trabajamos,#contacto,#grupos{background-repeat:no-repeat}
+.hero,section[aria-labelledby="para-quien"],#como-empezar,#preguntas,#la-consultoria,#contacto,#grupos{background-repeat:no-repeat}
 
 section[aria-labelledby="para-quien"]{padding-top:0}
 .clarity{aspect-ratio:1000/64;width:100%;margin-bottom:.6rem;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 64' fill='none' stroke-linecap='round'%3E%3Cpath d='M8 54 C260 54 420 14 900 28' stroke='%232F4A6B' stroke-opacity='.45' stroke-width='2' stroke-dasharray='2 9'/%3E%3Ccircle cx='8' cy='54' r='4' fill='%23F6F1E7' stroke='%232F4A6B' stroke-opacity='.8' stroke-width='2'/%3E%3Ccircle cx='950' cy='30' r='28' stroke='%232F4A6B' stroke-opacity='.3' stroke-width='1.6' stroke-dasharray='2 9'/%3E%3Ccircle cx='950' cy='30' r='17' stroke='%23A3B994' stroke-opacity='.9' stroke-width='1.8'/%3E%3Ccircle cx='950' cy='30' r='4.5' fill='%23E8BC62' stroke='none'/%3E%3C/svg%3E") no-repeat left bottom/100% 100%}
 
 #como-empezar{background-image:var(--d-sendero);background-size:min(620px,90vw) auto;background-position:right 3% top 1.5rem}
-#como-trabajamos{background-image:var(--d-puntos);background-size:min(300px,70vw) auto;background-position:right 4% top 1.75rem}
+#la-consultoria{background-image:var(--d-puntos);background-size:min(300px,70vw) auto;background-position:right 4% top 1.75rem}
 #preguntas{background-image:var(--d-circ);background-size:130px auto;background-position:right 4% top 1.5rem}
 #contacto{background-image:var(--d-horiz);background-size:min(420px,80vw) auto;background-position:right 4% bottom 1.5rem}
 @media (max-width:900px){#como-empezar{background-size:150px auto;background-position:right -24px top .75rem}.hero{background-size:min(420px,90%) auto}}
@@ -360,7 +360,7 @@ section[aria-labelledby="para-quien"]{padding-top:0}
   <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-main"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menú</span></button>
   <nav aria-label="Secciones" id="nav-main">
     <a href="/#sobre-mi"><img class="nav-ico" src="/img/ico/sobre-mi.png" alt="" width="20" height="20" decoding="async">Sobre mí</a>
-    <a href="/#como-trabajamos"><img class="nav-ico" src="/img/ico/trabajamos.png" alt="" width="20" height="20" decoding="async">Cómo trabajamos</a>
+    <a href="/#la-consultoria"><img class="nav-ico" src="/img/ico/trabajamos.png" alt="" width="20" height="20" decoding="async">La consultoría</a>
     <a href="/#como-empezar"><img class="nav-ico" src="/img/ico/empezar.png" alt="" width="20" height="20" decoding="async">Cómo empezar</a>
     <a href="/#preguntas"><img class="nav-ico" src="/img/ico/preguntas.png" alt="" width="20" height="20" decoding="async">Preguntas</a>
     <div class="has-sub" id="menu-eventos">
@@ -562,7 +562,7 @@ section[aria-labelledby="para-quien"]{padding-top:0}
     </div>
   </section>
 
-  <section class="band" id="como-trabajamos" data-view="como-trabajamos" aria-labelledby="formatos">
+  <section class="band" id="la-consultoria" data-view="la-consultoria" aria-labelledby="formatos">
     <div class="wrap">
       <div class="stack">
         <p class="eyebrow eyebrow--ico"><img class="sec-ico" src="/img/ico/trabajamos.png" alt="" width="44" height="44" decoding="async"><span>Cómo trabajamos 1 a 1</span></p>
@@ -602,9 +602,9 @@ section[aria-labelledby="para-quien"]{padding-top:0}
     </div>
   </section>
 
-  <div class="divider" data-view="como-trabajamos" aria-hidden="true"></div>
+  <div class="divider" data-view="la-consultoria" aria-hidden="true"></div>
 
-  <section class="band band--tint" id="marco" data-view="como-trabajamos" aria-labelledby="condiciones">
+  <section class="band band--tint" id="marco" data-view="la-consultoria" aria-labelledby="condiciones">
     <div class="wrap">
       <div class="stack sec-head">
         <p class="eyebrow">El marco del proceso</p>
@@ -652,9 +652,9 @@ section[aria-labelledby="para-quien"]{padding-top:0}
     </div>
   </section>
 
-  <div class="divider divider--2" data-view="como-trabajamos" aria-hidden="true"></div>
+  <div class="divider divider--2" data-view="la-consultoria" aria-hidden="true"></div>
 
-  <section class="band" id="grupos" data-view="como-trabajamos" aria-labelledby="grupos-t">
+  <section class="band" id="grupos" data-view="la-consultoria" aria-labelledby="grupos-t">
     <div class="wrap">
       <div class="stack sec-head">
         <p class="eyebrow eyebrow--ico"><img class="sec-ico" src="/img/ico/grupos.png" alt="" width="44" height="44" decoding="async"><span>Grupos y organizaciones</span></p>
@@ -800,7 +800,7 @@ section[aria-labelledby="para-quien"]{padding-top:0}
     var h=(location.hash||'').replace('#','');
     if(!h && location.pathname.replace(/\/+$/,'')==='/sesiondiciembre') h='sesiondiciembre';
     if(h==='sesion') h='sesiondiciembre';
-    if(h==='grupos'||h==='precios') h='como-trabajamos';
+    if(h==='grupos'||h==='precios'||h==='como-trabajamos') h='la-consultoria';
     if(h==='sesiondiciembre' && history.replaceState && (location.hash || location.pathname!=='/sesiondiciembre')) history.replaceState(null,'','/sesiondiciembre'+location.search);
     if(!names[h]) h='inicio';
     views.forEach(function(v){v.classList.toggle('active',v.getAttribute('data-view')===h)});
