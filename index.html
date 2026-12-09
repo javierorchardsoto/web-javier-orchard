@@ -347,14 +347,6 @@ section[aria-labelledby="para-quien"]{padding-top:0}
 <symbol id="i-wa" viewBox="0 0 172 172"><path d="M24 152l10-36A64 64 0 1 1 58 140z"/><path d="M68 58c-6 4-8 12-4 22 6 14 18 26 32 32 10 4 18 2 22-4l-2-8-14-6-8 8c-8-4-14-10-18-18l8-8-6-14z"/></symbol>
 <symbol id="i-ig" viewBox="0 0 172 172"><rect x="18" y="18" width="136" height="136" rx="40"/><circle cx="86" cy="86" r="32"/><circle class="fill" cx="126" cy="46" r="6"/></symbol>
 </defs></svg>
-<a class="banner" id="promo-sec" href="/sesiondiciembre" aria-label="Próxima sesión grupal: domingo 13 de diciembre, de 10:30 a 12:00, online en vivo por Zoom">
-  <span class="banner-in">
-    <span class="promo-label"><i class="dot" aria-hidden="true"></i>Próxima sesión grupal</span>
-    <span class="promo-when"><span class="d-full">Domingo 13 de diciembre</span><span class="d-short">Dom 13 dic</span> · 10:30–12:00<span class="hm"> · online en vivo</span> <b class="promo-count" id="promo-count"></b></span>
-    <span class="promo-t">Alíviate. Desde la Reacción a la Presencia.</span>
-    <span class="promo-a" id="promo-a">Más información →</span>
-  </span>
-</a>
 <header class="site-head"><div class="wrap top">
   <div class="brand"><a href="/#inicio"><img class="brand-ico" src="/img/ico/inicio.png" alt="" width="44" height="44" decoding="async"><span class="brand-t">Javier Orchard Soto <span>· Hari Avtar</span></span></a></div>
   <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-main"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menú</span></button>
@@ -363,12 +355,6 @@ section[aria-labelledby="para-quien"]{padding-top:0}
     <a href="/#la-consultoria"><img class="nav-ico" src="/img/ico/trabajamos.png" alt="" width="20" height="20" decoding="async">La consultoría</a>
     <a href="/#como-empezar"><img class="nav-ico" src="/img/ico/empezar.png" alt="" width="20" height="20" decoding="async">Cómo empezar</a>
     <a href="/#preguntas"><img class="nav-ico" src="/img/ico/preguntas.png" alt="" width="20" height="20" decoding="async">Preguntas</a>
-    <div class="has-sub" id="menu-eventos">
-      <button type="button" class="sub-btn" aria-expanded="false" aria-controls="sub-eventos"><img class="nav-ico" src="/img/ico/eventos.png" alt="" width="20" height="20" decoding="async">Eventos <span aria-hidden="true">▾</span></button>
-      <ul class="sub" id="sub-eventos" hidden>
-        <li><a href="/sesiondiciembre">Sesión grupal 13 dic</a></li>
-      </ul>
-    </div>
     <a href="/#contacto"><img class="nav-ico" src="/img/ico/contacto.png" alt="" width="20" height="20" decoding="async">Contacto</a>
   </nav>
 </div></header>
@@ -702,22 +688,11 @@ section[aria-labelledby="para-quien"]{padding-top:0}
   </section>
 
   
+  <!-- Solo la pantalla de resultado del pago (Webpay vuelve aquí con ?pago=…). Sin ese parámetro, /sesiondiciembre lleva al inicio. -->
   <section class="band" id="sesiondiciembre" data-view="sesiondiciembre" aria-labelledby="sesion-t">
     <div class="wrap">
       <div class="stack sec-head">
-        <p class="eyebrow eyebrow--ico"><img class="sec-ico" src="/img/ico/eventos.png" alt="" width="44" height="44" decoding="async"><span>Sesión grupal online en vivo</span></p>
-        <h2 id="sesion-t">Alíviate. Desde la Reacción a la Presencia.<span class="sesion-sub">“Herramientas para abordar los desafíos de este tiempo.”</span></h2>
-      </div>
-      <figure class="sesion-hero"><img src="/img/sesion-aliviate.jpg" alt="Javier sentado junto a un lago rodeado de montañas" width="1280" height="853" decoding="async"></figure>
-      <div class="two">
-      <div class="stack">
-        <p>Diciembre llega con cansancio acumulado, pendientes y la sensación de ir contra el reloj. Muchas veces el desafío no es una sola cosa: es el conjunto, y no sabemos por dónde empezar.</p>
-        <p>En esta sesión nos detenemos a descubrir y reconocer los recursos personales que cada quien tiene o puede desarrollar, para abordar los desafíos de este tiempo en su vida, integrando aquello que ha estado presente en nuestra historia con el potencial que nos presenta la vida que está presente en nosotros.</p>
-        <ul class="facts">
-          <li><b>Cuándo</b><span>Domingo 13 de diciembre de 2026, 10:30 AM a 12:00 hrs. (hora de Chile)</span></li>
-          <li><b>Dónde</b><span>Online, en vivo por Zoom.</span></li>
-          <li><b>Quién</b><span>Javier, Hari Avtar</span></li>
-        </ul>
+        <h2 id="sesion-t">Tu inscripción a la sesión grupal</h2>
       </div>
       <div class="formcard" id="sesion-card">
         <div id="pago-resultado" role="status" hidden>
@@ -730,55 +705,7 @@ section[aria-labelledby="para-quien"]{padding-top:0}
             <a class="btn btn--ghost" id="cal-ics">Apple, Outlook u otro (.ics)</a>
           </div>
         </div>
-
-        <!-- Compra del cupo: se muestra solo cuando el servidor habilita la venta (ver /api/sesion/estado). -->
-        <div id="buy" hidden>
-          <p class="banner-test" id="buy-test" hidden>Modo de prueba: no se cobra nada. Usa las tarjetas de prueba de Transbank.</p>
-          <h3 id="buy-t">Reserva tu cupo</h3>
-          <p class="price">$17.000 <small>pesos chilenos</small></p>
-          <ul class="buy-includes">
-            <li>Sesión en vivo de 90 minutos</li>
-            <li>No grabaré esta sesión grupal, pues será un espacio cuidado y reservado para quienes asistan.</li>
-          </ul>
-          <form id="buy-form" aria-labelledby="buy-t" novalidate>
-            <p class="hp" aria-hidden="true"><label>No llenar: <input name="web" tabindex="-1" autocomplete="off"></label></p>
-            <div class="field"><label for="b-nombre">Nombre</label><input id="b-nombre" name="nombre" type="text" autocomplete="name" required maxlength="80"></div>
-            <div class="field"><label for="b-email">Correo electrónico</label><input id="b-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="120"></div>
-            <div class="notice notice--strong"><p><b>Condiciones.</b> Si no puedes asistir, te devuelvo el pago hasta el domingo 6 de diciembre (7 días antes); después de esa fecha no hay devolución.</p></div>
-            <label class="check"><input type="checkbox" name="aceptaPolitica" required><span>Acepto las condiciones.</span></label>
-            <label class="check"><input type="checkbox" name="aceptaCorreo" required><span>Acepto que Javier, Hari Avtar use mi nombre y correo para enviarme la confirmación y la información de esta sesión.</span></label>
-            <button class="btn btn--solid" type="submit">Pagar $17.000 y reservar mi cupo</button>
-            <p class="form-msg" role="status" aria-live="polite" hidden></p>
-          </form>
-          <div id="buy-soldout" hidden>
-            <h3>Esta sesión ya está completa.</h3>
-            <p>Gracias por tu interés. Si quieres, déjame tus datos y te escribo según lo que te interese.</p>
-            <form id="agotada-form" name="sesion-agotada" method="POST" data-netlify="true" netlify-honeypot="bot-field" aria-label="Dejar mis datos">
-              <input type="hidden" name="form-name" value="sesion-agotada">
-              <p class="hp" aria-hidden="true"><label>No llenar: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-              <label class="check"><input type="checkbox" name="interes" value="segunda-version"><span>Que me avises si abres una segunda versión de esta sesión grupal (lista de espera).</span></label>
-              <label class="check"><input type="checkbox" name="interes" value="acompanamiento-1a1"><span>Conocer otras formas de acompañamiento, como el acompañamiento 1 a 1.</span></label>
-              <div class="field"><label for="a-nombre">Nombre</label><input id="a-nombre" name="nombre" type="text" autocomplete="given-name" required maxlength="80"></div>
-              <div class="field"><label for="a-email">Correo electrónico</label><input id="a-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="120"></div>
-              <label class="check"><input type="checkbox" name="acepta" value="si" required><span>Acepto que Javier, Hari Avtar use mi nombre y correo para escribirme sobre lo que marqué.</span></label>
-              <button class="btn btn--solid" type="submit">Dejar mis datos</button>
-              <p class="form-msg" role="status" aria-live="polite" hidden></p>
-            </form>
-            <div class="thanks" id="agotada-gracias" hidden>
-              <h3>Gracias, te escribiré pronto.</h3>
-              <p>Te escribiré al correo que dejaste. Revisa también tu carpeta de spam.</p>
-            </div>
-            <p class="note">Si prefieres, <a href="https://wa.me/message/CFSYMFLYW5UGB1" target="_blank" rel="noopener">escríbeme por WhatsApp</a>.</p>
-          </div>
-          <p class="note" id="buy-foot">Pago con tarjeta de crédito o débito, por Webpay. ¿Pagas desde fuera de Chile? <a href="https://wa.me/message/CFSYMFLYW5UGB1" target="_blank" rel="noopener">Escríbeme por WhatsApp</a> y coordinamos.</p>
-        </div>
-
-        <!-- Mientras la venta no está abierta. -->
-        <div id="waitlist">
-          <h3>La inscripción se abrirá pronto.</h3>
-          <p>Si quieres que te avise cuando esté abierta, <a href="https://wa.me/message/CFSYMFLYW5UGB1" target="_blank" rel="noopener">escríbeme por WhatsApp</a>.</p>
-        </div>
-      </div>
+        <p class="note"><a href="/#inicio">Volver al inicio</a></p>
       </div>
     </div>
   </section>
@@ -798,35 +725,20 @@ section[aria-labelledby="para-quien"]{padding-top:0}
   views.forEach(function(v){names[v.getAttribute('data-view')]=1});
   function show(){
     var h=(location.hash||'').replace('#','');
-    if(!h && location.pathname.replace(/\/+$/,'')==='/sesiondiciembre') h='sesiondiciembre';
-    if(h==='sesion') h='sesiondiciembre';
+    if(location.pathname.replace(/\/+$/,'')==='/sesiondiciembre'){
+      if(/[?&]pago=/.test(location.search)) h='sesiondiciembre'; else { location.replace('/'); return; }
+    } else if(h==='sesion'||h==='sesiondiciembre') h='inicio';
     if(h==='grupos'||h==='precios'||h==='como-trabajamos') h='la-consultoria';
-    if(h==='sesiondiciembre' && history.replaceState && (location.hash || location.pathname!=='/sesiondiciembre')) history.replaceState(null,'','/sesiondiciembre'+location.search);
     if(!names[h]) h='inicio';
     views.forEach(function(v){v.classList.toggle('active',v.getAttribute('data-view')===h)});
     links.forEach(function(a){
-      if(a.getAttribute('href')===(h==='sesiondiciembre'?'/sesiondiciembre':'/#'+h)) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+      if(a.getAttribute('href')==='/#'+h) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
     });
     window.scrollTo(0,0);
   }
   window.addEventListener('hashchange',show);
   show();
 
-  /* Menú Eventos ▾ y anuncio: ambos desaparecen al empezar la sesión (13 dic 2026, 10:30 Chile, UTC-3). */
-  var INICIO=Date.UTC(2026,11,13,13,30), ahora=Date.now();
-  var menu=document.getElementById('menu-eventos'), btn=menu.querySelector('.sub-btn'), sub=document.getElementById('sub-eventos');
-  var promo=document.getElementById('promo-sec');
-  if(ahora>=INICIO){ menu.hidden=true; promo.hidden=true; }
-  else{
-    var hoy=new Date().toLocaleDateString('en-CA',{timeZone:'America/Santiago'}).split('-');
-    var dias=Math.round((Date.UTC(2026,11,13)-Date.UTC(+hoy[0],+hoy[1]-1,+hoy[2]))/864e5);
-    var c=document.getElementById('promo-count');
-    c.textContent=dias<=0?'Es hoy':dias===1?'Falta 1 día':'Faltan '+dias+' días';
-  }
-  function cerrar(){ btn.setAttribute('aria-expanded','false'); sub.hidden=true; }
-  btn.addEventListener('click',function(e){ e.stopPropagation(); var abre=sub.hidden; btn.setAttribute('aria-expanded',abre); sub.hidden=!abre; });
-  document.addEventListener('click',function(e){ if(!menu.contains(e.target)) cerrar(); else if(e.target.closest('a')) cerrar(); });
-  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!sub.hidden){ cerrar(); btn.focus(); } });
   /* Menú del celular: botón ☰, se esconde al bajar y reaparece al subir */
   var head=document.querySelector('.site-head'), mt=document.getElementById('menu-toggle'), ultimo=window.scrollY;
   function cierraMenu(){ head.classList.remove('open'); mt.setAttribute('aria-expanded','false'); }
@@ -840,37 +752,20 @@ section[aria-labelledby="para-quien"]{padding-top:0}
     if(y<80||d<-6) head.classList.remove('hide'); else if(d>6) head.classList.add('hide');
     ultimo=y;
   },{passive:true});
-  function marca(){ btn.classList.toggle('on',(location.pathname.replace(/\/+$/,'')==='/sesiondiciembre')||location.hash==='#sesiondiciembre'||location.hash==='#sesion'); }
-  window.addEventListener('hashchange',marca); marca();
 })();
 
-/* Sesión completa: guarda el interés (segunda versión o acompañamiento 1 a 1). */
-(function(){
-  var f=document.getElementById('agotada-form'); if(!f) return;
-  var msg=f.querySelector('.form-msg'), btn=f.querySelector('button[type=submit]'), gracias=document.getElementById('agotada-gracias');
-  f.addEventListener('submit',function(e){
-    e.preventDefault();
-    if(!f.querySelector('input[name=interes]:checked')){ msg.textContent='Marca al menos una opción para saber qué te interesa.'; msg.hidden=false; return; }
-    btn.disabled=true; msg.hidden=true;
-    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
-      .then(function(r){ if(!r.ok) throw new Error(r.status); f.hidden=true; gracias.hidden=false; })
-      .catch(function(){ msg.textContent='No pudimos guardar tus datos. Puedes intentarlo de nuevo, o escribirme por WhatsApp.'; msg.hidden=false; btn.disabled=false; });
-  });
-})();
-
-/* Compra del cupo con Webpay. Si el servidor no habilita la venta, la página muestra el aviso de que la inscripción se abrirá pronto. */
+/* Resultado del pago con Webpay: la vuelta trae ?pago=… y, si fue exitoso, el número de orden. */
 (function(){
   var $=function(id){return document.getElementById(id)};
   var card=$('sesion-card'); if(!card) return;
-  var buy=$('buy'), wait=$('waitlist'), form=$('buy-form'), resultado=$('pago-resultado');
-  var msg=form.querySelector('.form-msg'), btn=form.querySelector('button[type=submit]');
+  var resultado=$('pago-resultado');
 
   var TEXTOS={
     ok:['Tu cupo está confirmado.','Gracias por inscribirte. Te envié la confirmación al correo que dejaste; si no lo recibes en 5 minutos, revisa también tu carpeta Spam. Si no lo encuentras, escríbeme por WhatsApp.'],
-    cancelado:['No se completó el pago.','No se hizo ningún cobro y tu cupo quedó libre. Si quieres, puedes intentarlo de nuevo cuando quieras.'],
-    rechazado:['Tu banco no aprobó el pago.','No se te cobró nada. Si quieres, puedes intentarlo de nuevo con otra tarjeta, o escribirme por WhatsApp y lo vemos juntos.'],
-    expirada:['Tu reserva ya no está vigente.','Pasó un rato antes de completar el pago y el cupo volvió a quedar disponible. No se hizo ningún cobro. Puedes volver a reservar cuando quieras.'],
-    error:['No pudimos confirmar tu pago.','Si el banco te hizo el cobro, escríbeme por WhatsApp y lo reviso enseguida. Si no, puedes intentarlo de nuevo.']
+    cancelado:['No se completó el pago.','No se hizo ningún cobro. La inscripción para esta sesión ya está cerrada; si tienes dudas, escríbeme por WhatsApp.'],
+    rechazado:['Tu banco no aprobó el pago.','No se te cobró nada. La inscripción para esta sesión ya está cerrada; si quieres, escríbeme por WhatsApp y lo vemos juntos.'],
+    expirada:['Tu reserva ya no está vigente.','Pasó un rato antes de completar el pago y el cupo volvió a quedar disponible. No se hizo ningún cobro. La inscripción para esta sesión ya está cerrada; si quieres, escríbeme por WhatsApp.'],
+    error:['No pudimos confirmar tu pago.','Si el banco te hizo el cobro, escríbeme por WhatsApp y lo reviso enseguida.']
   };
   function mostrarComprobante(orden){
     fetch('/api/sesion/comprobante?orden='+encodeURIComponent(orden),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(c){
@@ -886,7 +781,7 @@ section[aria-labelledby="para-quien"]{padding-top:0}
   var params=new URLSearchParams(location.search), pago=params.get('pago');
   if(pago && TEXTOS[pago]){
     $('pago-titulo').textContent=TEXTOS[pago][0]; $('pago-texto').textContent=TEXTOS[pago][1];
-    resultado.hidden=false; wait.hidden=true;
+    resultado.hidden=false;
     // El número de orden (viene en la dirección tras el pago) es lo que autoriza a recibir el evento con el enlace de Zoom.
     var orden=params.get('orden');
     if(pago==='ok' && orden && /^S13-[a-f0-9]{12}$/.test(orden)){
@@ -897,36 +792,6 @@ section[aria-labelledby="para-quien"]{padding-top:0}
     }
     if(history.replaceState) history.replaceState(null,'','/sesiondiciembre');
   }
-
-  fetch('/api/sesion/estado',{cache:'no-store'}).then(function(r){return r.json()}).then(function(s){
-    if(!s || !s.abierto) return;
-    $('promo-a').textContent='Reserva tu cupo →';
-    if(pago==='ok') return;
-    wait.hidden=true; buy.hidden=false;
-    if(s.modoPrueba) $('buy-test').hidden=false;
-    if(s.agotado){ form.hidden=true; $('buy-soldout').hidden=false; $('buy-foot').hidden=true; }
-  }).catch(function(){ /* sin servidor: se mantiene el aviso de inscripción próxima */ });
-
-  var ERRORES={agotado:'Los cupos se acaban de agotar.',cerrado:'La inscripción todavía no está abierta.',nombre:'Escribe tu nombre.',email:'Revisa tu correo electrónico.',politica:'Para continuar, acepta las condiciones.',correo:'Para continuar, acepta el uso de tu correo para la confirmación.'};
-  form.addEventListener('submit',function(e){
-    e.preventDefault();
-    msg.hidden=true;
-    var fd=new FormData(form);
-    if(!fd.get('aceptaPolitica')){ msg.textContent=ERRORES.politica; msg.hidden=false; return; }
-    if(!fd.get('aceptaCorreo')){ msg.textContent=ERRORES.correo; msg.hidden=false; return; }
-    btn.disabled=true;
-    fetch('/api/sesion/checkout',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
-      nombre:fd.get('nombre'),email:fd.get('email'),web:fd.get('web')||'',aceptaPolitica:true,aceptaCorreo:true
-    })}).then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j}})}).then(function(x){
-      if(!x.ok) throw x.j;
-      var f=document.createElement('form'); f.method='POST'; f.action=x.j.url;
-      var i=document.createElement('input'); i.type='hidden'; i.name='token_ws'; i.value=x.j.token;
-      f.appendChild(i); document.body.appendChild(f); f.submit();
-    }).catch(function(err){
-      msg.textContent=(err && ERRORES[err.error]) || 'No pudimos iniciar el pago. Puedes intentarlo de nuevo, o escribirme por WhatsApp y te ayudo.';
-      msg.hidden=false; btn.disabled=false;
-    });
-  });
 })();
 </script>
 

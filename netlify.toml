@@ -5,8 +5,16 @@
   directory = "netlify/functions"
   node_bundler = "esbuild"
 
+# La página de la sesión se retiró. Solo queda la pantalla del resultado de pago (Webpay vuelve con ?pago=…).
 [[redirects]]
   from = "/sesiondiciembre"
+  query = {pago = ":pago"}
   to = "/index.html"
   status = 200
+  force = true
+
+[[redirects]]
+  from = "/sesiondiciembre"
+  to = "/"
+  status = 302
   force = true
